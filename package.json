@@ -1,0 +1,1 @@
+{"description":"Instagram Information API - public profile info by username","devDependencies":{"@types/node":"^22.10.0","typescript":"^5.6.3"},"engines":{"node":">=18"},"name":"instagram-info-api","private":true,"scripts":{"deploy":"vercel --prod","dev":"vercel dev","typecheck":"tsc --noEmit"},"version":"1.3.0"}
